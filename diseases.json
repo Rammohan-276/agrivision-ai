@@ -1,0 +1,1515 @@
+{
+  "Apple___Apple_scab": {
+    "crop": "Apple",
+    "disease": "Apple Scab",
+    "severity": "Medium",
+    "symptoms": "Olive-green to brown velvety spots on leaves and fruit, leaves may curl and drop.",
+    "immediate_action": [
+      "Remove and destroy fallen and infected leaves",
+      "Spray a suitable fungicide as per label"
+    ],
+    "prevention": [
+      "Prune for airflow",
+      "Clean up fallen leaves every autumn"
+    ],
+    "products": [
+      {
+        "type": "Protectant fungicide (e.g. sulphur or copper based)",
+        "name": "Dithane M-45 (mancozeb)",
+        "link": "https://www.google.com/search?q=Dithane+M-45+%28mancozeb%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Score (difenoconazole)",
+        "link": "https://www.google.com/search?q=Score+%28difenoconazole%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "सेब",
+      "disease": "सेब का स्कैब",
+      "severity": "मध्यम",
+      "symptoms": "पत्तियों और फल पर जैतूनी-हरे से भूरे मखमली धब्बे, पत्तियाँ मुड़कर गिर सकती हैं।",
+      "immediate_action": [
+        "गिरी हुई और बीमार पत्तियाँ उठाकर नष्ट कर दें",
+        "लेबल के अनुसार उपयुक्त फफूंदनाशक दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "हवा के लिए छंटाई करें",
+        "हर पतझड़ में गिरी हुई पत्तियाँ साफ़ कर दें"
+      ]
+    }
+  },
+  "Apple___Black_rot": {
+    "crop": "Apple",
+    "disease": "Apple Black Rot",
+    "severity": "High",
+    "symptoms": "Brown leaf spots with purple edges (frogeye), rotting fruit and cankers on branches.",
+    "immediate_action": [
+      "Prune out dead and cankered branches",
+      "Remove mummified fruit",
+      "Spray a suitable fungicide as per label"
+    ],
+    "prevention": [
+      "Keep trees pruned and open",
+      "Remove dead wood from the orchard"
+    ],
+    "products": [
+      {
+        "type": "Protectant fungicide",
+        "name": "Dithane M-45 (mancozeb)",
+        "link": "https://www.google.com/search?q=Dithane+M-45+%28mancozeb%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Score (difenoconazole)",
+        "link": "https://www.google.com/search?q=Score+%28difenoconazole%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "सेब",
+      "disease": "सेब का ब्लैक रॉट (काली सड़न)",
+      "severity": "ज़्यादा",
+      "symptoms": "पत्तियों पर बैंगनी किनारे वाले भूरे धब्बे (मेंढक की आँख जैसे), फल सड़ना और शाखाओं पर घाव।",
+      "immediate_action": [
+        "सूखी और रोगग्रस्त (कैंकर वाली) शाखाएँ काट दें",
+        "सूखे सिकुड़े फल हटा दें",
+        "लेबल के अनुसार उपयुक्त फफूंदनाशक दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "पेड़ों की छंटाई करके उन्हें खुला रखें",
+        "बाग से सूखी लकड़ी हटा दें"
+      ]
+    }
+  },
+  "Apple___Cedar_apple_rust": {
+    "crop": "Apple",
+    "disease": "Cedar Apple Rust",
+    "severity": "Medium",
+    "symptoms": "Bright yellow-orange spots on the upper leaf surface, tube-like growths underneath.",
+    "immediate_action": [
+      "Remove nearby infected juniper or cedar plants if possible",
+      "Spray a suitable fungicide as per label"
+    ],
+    "prevention": [
+      "Plant resistant varieties",
+      "Avoid planting apples close to cedar or juniper"
+    ],
+    "products": [
+      {
+        "type": "Fungicide recommended for rust diseases",
+        "name": "Score (difenoconazole)",
+        "link": "https://www.google.com/search?q=Score+%28difenoconazole%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Dithane M-45 (mancozeb)",
+        "link": "https://www.google.com/search?q=Dithane+M-45+%28mancozeb%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "सेब",
+      "disease": "सेब का सीडर रस्ट (गेरुआ)",
+      "severity": "मध्यम",
+      "symptoms": "पत्ती की ऊपरी सतह पर चमकीले पीले-नारंगी धब्बे और नीचे नली जैसे उभार।",
+      "immediate_action": [
+        "हो सके तो पास के बीमार जुनिपर या देवदार के पौधे हटा दें",
+        "लेबल के अनुसार उपयुक्त फफूंदनाशक दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "रोग-रोधी किस्में लगाएँ",
+        "सेब के पेड़ देवदार या जुनिपर के पास न लगाएँ"
+      ]
+    }
+  },
+  "Apple___healthy": {
+    "crop": "Apple",
+    "disease": "Healthy",
+    "severity": "None",
+    "symptoms": "Leaf looks normal with no visible disease signs.",
+    "immediate_action": [
+      "No treatment needed",
+      "Keep monitoring the plants regularly"
+    ],
+    "prevention": [
+      "Water at the base of the plant",
+      "Keep the field clean of weeds and fallen leaves",
+      "Use balanced fertilizer"
+    ],
+    "products": [],
+    "hi": {
+      "crop": "सेब",
+      "disease": "स्वस्थ",
+      "severity": "कोई नहीं",
+      "symptoms": "पत्ती सामान्य दिख रही है, बीमारी के कोई निशान नहीं हैं।",
+      "immediate_action": [
+        "किसी इलाज की ज़रूरत नहीं",
+        "पौधों की नियमित निगरानी करते रहें"
+      ],
+      "prevention": [
+        "पानी पौधे की जड़ के पास दें",
+        "खेत को खरपतवार और गिरी हुई पत्तियों से साफ़ रखें",
+        "संतुलित खाद का इस्तेमाल करें"
+      ]
+    }
+  },
+  "Blueberry___healthy": {
+    "crop": "Blueberry",
+    "disease": "Healthy",
+    "severity": "None",
+    "symptoms": "Leaf looks normal with no visible disease signs.",
+    "immediate_action": [
+      "No treatment needed",
+      "Keep monitoring the plants regularly"
+    ],
+    "prevention": [
+      "Water at the base of the plant",
+      "Keep the field clean of weeds and fallen leaves",
+      "Use balanced fertilizer"
+    ],
+    "products": [],
+    "hi": {
+      "crop": "ब्लूबेरी",
+      "disease": "स्वस्थ",
+      "severity": "कोई नहीं",
+      "symptoms": "पत्ती सामान्य दिख रही है, बीमारी के कोई निशान नहीं हैं।",
+      "immediate_action": [
+        "किसी इलाज की ज़रूरत नहीं",
+        "पौधों की नियमित निगरानी करते रहें"
+      ],
+      "prevention": [
+        "पानी पौधे की जड़ के पास दें",
+        "खेत को खरपतवार और गिरी हुई पत्तियों से साफ़ रखें",
+        "संतुलित खाद का इस्तेमाल करें"
+      ]
+    }
+  },
+  "Cherry_(including_sour)___healthy": {
+    "crop": "Cherry",
+    "disease": "Healthy",
+    "severity": "None",
+    "symptoms": "Leaf looks normal with no visible disease signs.",
+    "immediate_action": [
+      "No treatment needed",
+      "Keep monitoring the plants regularly"
+    ],
+    "prevention": [
+      "Water at the base of the plant",
+      "Keep the field clean of weeds and fallen leaves",
+      "Use balanced fertilizer"
+    ],
+    "products": [],
+    "hi": {
+      "crop": "चेरी",
+      "disease": "स्वस्थ",
+      "severity": "कोई नहीं",
+      "symptoms": "पत्ती सामान्य दिख रही है, बीमारी के कोई निशान नहीं हैं।",
+      "immediate_action": [
+        "किसी इलाज की ज़रूरत नहीं",
+        "पौधों की नियमित निगरानी करते रहें"
+      ],
+      "prevention": [
+        "पानी पौधे की जड़ के पास दें",
+        "खेत को खरपतवार और गिरी हुई पत्तियों से साफ़ रखें",
+        "संतुलित खाद का इस्तेमाल करें"
+      ]
+    }
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "crop": "Cherry",
+    "disease": "Powdery Mildew",
+    "severity": "Medium",
+    "symptoms": "White powdery coating on leaves and young shoots, leaves may curl.",
+    "immediate_action": [
+      "Prune and destroy badly affected shoots",
+      "Spray sulphur-based or recommended fungicide as per label"
+    ],
+    "prevention": [
+      "Improve airflow by pruning",
+      "Avoid excess nitrogen fertilizer"
+    ],
+    "products": [
+      {
+        "type": "Sulphur-based fungicide",
+        "name": "Thiovit Jet (wettable sulphur)",
+        "link": "https://www.google.com/search?q=Thiovit+Jet+%28wettable+sulphur%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Score (difenoconazole)",
+        "link": "https://www.google.com/search?q=Score+%28difenoconazole%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "चेरी",
+      "disease": "चूर्णिल आसिता (पाउडरी मिल्ड्यू)",
+      "severity": "मध्यम",
+      "symptoms": "पत्तियों और नई टहनियों पर सफ़ेद पाउडर जैसी परत, पत्तियाँ मुड़ सकती हैं।",
+      "immediate_action": [
+        "बुरी तरह प्रभावित टहनियों को काटकर नष्ट करें",
+        "लेबल के अनुसार सल्फर वाली या सुझाई गई फफूंदनाशक दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "छंटाई करके हवा का आना-जाना बेहतर करें",
+        "नाइट्रोजन वाली खाद ज़्यादा न डालें"
+      ]
+    }
+  },
+  "Corn_(maize)___healthy": {
+    "crop": "Corn (Maize)",
+    "disease": "Healthy",
+    "severity": "None",
+    "symptoms": "Leaf looks normal with no visible disease signs.",
+    "immediate_action": [
+      "No treatment needed",
+      "Keep monitoring the plants regularly"
+    ],
+    "prevention": [
+      "Water at the base of the plant",
+      "Keep the field clean of weeds and fallen leaves",
+      "Use balanced fertilizer"
+    ],
+    "products": [],
+    "hi": {
+      "crop": "मक्का",
+      "disease": "स्वस्थ",
+      "severity": "कोई नहीं",
+      "symptoms": "पत्ती सामान्य दिख रही है, बीमारी के कोई निशान नहीं हैं।",
+      "immediate_action": [
+        "किसी इलाज की ज़रूरत नहीं",
+        "पौधों की नियमित निगरानी करते रहें"
+      ],
+      "prevention": [
+        "पानी पौधे की जड़ के पास दें",
+        "खेत को खरपतवार और गिरी हुई पत्तियों से साफ़ रखें",
+        "संतुलित खाद का इस्तेमाल करें"
+      ]
+    }
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "crop": "Corn (Maize)",
+    "disease": "Gray Leaf Spot",
+    "severity": "Medium",
+    "symptoms": "Narrow rectangular tan to gray lesions running along the leaf veins.",
+    "immediate_action": [
+      "Spray a suitable fungicide if infection is spreading",
+      "Remove heavily infected plant debris after harvest"
+    ],
+    "prevention": [
+      "Rotate crops",
+      "Use resistant hybrids",
+      "Plough in crop residue after harvest"
+    ],
+    "products": [
+      {
+        "type": "Fungicide recommended for leaf spot diseases",
+        "name": "Dithane M-45 (mancozeb)",
+        "link": "https://www.google.com/search?q=Dithane+M-45+%28mancozeb%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Score (difenoconazole)",
+        "link": "https://www.google.com/search?q=Score+%28difenoconazole%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "मक्का",
+      "disease": "ग्रे लीफ स्पॉट (धूसर पत्ती धब्बा)",
+      "severity": "मध्यम",
+      "symptoms": "पत्ती की नसों के साथ-साथ पतले आयताकार भूरे-धूसर धब्बे।",
+      "immediate_action": [
+        "संक्रमण फैल रहा हो तो उपयुक्त फफूंदनाशक दवा का छिड़काव करें",
+        "कटाई के बाद भारी संक्रमित पौधों के अवशेष हटा दें"
+      ],
+      "prevention": [
+        "फसल चक्र अपनाएँ (हर बार अलग फसल लगाएँ)",
+        "रोग-रोधी संकर किस्में इस्तेमाल करें",
+        "कटाई के बाद फसल के अवशेष को खेत में जोतकर मिला दें"
+      ]
+    }
+  },
+  "Corn_(maize)___Common_rust_": {
+    "crop": "Corn (Maize)",
+    "disease": "Common Rust",
+    "severity": "Medium",
+    "symptoms": "Small reddish-brown powdery pustules on both sides of the leaf.",
+    "immediate_action": [
+      "Spray a suitable fungicide if infection is heavy",
+      "Monitor nearby plants"
+    ],
+    "prevention": [
+      "Plant resistant hybrids",
+      "Sow at the recommended time"
+    ],
+    "products": [
+      {
+        "type": "Fungicide recommended for rust diseases",
+        "name": "Dithane M-45 (mancozeb)",
+        "link": "https://www.google.com/search?q=Dithane+M-45+%28mancozeb%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Score (difenoconazole)",
+        "link": "https://www.google.com/search?q=Score+%28difenoconazole%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "मक्का",
+      "disease": "आम रस्ट (गेरुआ रोग)",
+      "severity": "मध्यम",
+      "symptoms": "पत्ती की दोनों तरफ़ छोटे लाल-भूरे पाउडर जैसे उभार।",
+      "immediate_action": [
+        "संक्रमण ज़्यादा हो तो उपयुक्त फफूंदनाशक दवा का छिड़काव करें",
+        "आसपास के पौधों पर नज़र रखें"
+      ],
+      "prevention": [
+        "रोग-रोधी संकर किस्में लगाएँ",
+        "सुझाए गए समय पर बुवाई करें"
+      ]
+    }
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "crop": "Corn (Maize)",
+    "disease": "Northern Leaf Blight",
+    "severity": "High",
+    "symptoms": "Long cigar-shaped gray-green to tan lesions on the leaves.",
+    "immediate_action": [
+      "Spray a suitable fungicide as per label",
+      "Remove severely infected plants"
+    ],
+    "prevention": [
+      "Rotate crops",
+      "Use resistant hybrids",
+      "Manage crop residue"
+    ],
+    "products": [
+      {
+        "type": "Fungicide recommended for leaf blight",
+        "name": "Dithane M-45 (mancozeb)",
+        "link": "https://www.google.com/search?q=Dithane+M-45+%28mancozeb%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Score (difenoconazole)",
+        "link": "https://www.google.com/search?q=Score+%28difenoconazole%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "मक्का",
+      "disease": "उत्तरी पत्ती झुलसा",
+      "severity": "ज़्यादा",
+      "symptoms": "पत्तियों पर लंबे सिगार जैसे धूसर-हरे से भूरे धब्बे।",
+      "immediate_action": [
+        "लेबल के अनुसार उपयुक्त फफूंदनाशक दवा का छिड़काव करें",
+        "बहुत ज़्यादा बीमार पौधे हटा दें"
+      ],
+      "prevention": [
+        "फसल चक्र अपनाएँ (हर बार अलग फसल लगाएँ)",
+        "रोग-रोधी संकर किस्में इस्तेमाल करें",
+        "फसल के अवशेष का सही प्रबंधन करें"
+      ]
+    }
+  },
+  "Grape___Black_rot": {
+    "crop": "Grape",
+    "disease": "Grape Black Rot",
+    "severity": "High",
+    "symptoms": "Brown circular leaf spots with dark edges, shriveled black mummified berries.",
+    "immediate_action": [
+      "Remove infected leaves and mummified berries",
+      "Spray a suitable fungicide as per label"
+    ],
+    "prevention": [
+      "Prune for airflow",
+      "Remove old fruit and debris"
+    ],
+    "products": [
+      {
+        "type": "Protectant fungicide",
+        "name": "Dithane M-45 (mancozeb)",
+        "link": "https://www.google.com/search?q=Dithane+M-45+%28mancozeb%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Score (difenoconazole)",
+        "link": "https://www.google.com/search?q=Score+%28difenoconazole%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "अंगूर",
+      "disease": "अंगूर का ब्लैक रॉट (काली सड़न)",
+      "severity": "ज़्यादा",
+      "symptoms": "किनारों पर गहरे रंग वाले गोल भूरे पत्ती धब्बे और काले सूखे सिकुड़े दाने।",
+      "immediate_action": [
+        "बीमार पत्तियाँ और सूखे सिकुड़े दाने हटा दें",
+        "लेबल के अनुसार उपयुक्त फफूंदनाशक दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "हवा के लिए छंटाई करें",
+        "पुराने फल और कचरा हटा दें"
+      ]
+    }
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "crop": "Grape",
+    "disease": "Esca (Black Measles)",
+    "severity": "High",
+    "symptoms": "Tiger-stripe pattern on leaves, dark spots on berries, may cause vine decline.",
+    "immediate_action": [
+      "Prune and remove affected vines or arms",
+      "Disinfect pruning tools between plants"
+    ],
+    "prevention": [
+      "Protect pruning wounds",
+      "Avoid heavy pruning in wet weather"
+    ],
+    "products": [
+      {
+        "type": "Pruning wound protectant (ask local agri expert)",
+        "name": "",
+        "link": "",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "अंगूर",
+      "disease": "एस्का (ब्लैक मीज़ल्स)",
+      "severity": "ज़्यादा",
+      "symptoms": "पत्तियों पर बाघ की धारियों जैसा पैटर्न, दानों पर गहरे धब्बे, बेल कमज़ोर हो सकती है।",
+      "immediate_action": [
+        "प्रभावित बेलों या शाखाओं को काटकर हटा दें",
+        "एक पौधे से दूसरे पर जाने से पहले छंटाई के औज़ार कीटाणुरहित करें"
+      ],
+      "prevention": [
+        "छंटाई के घावों को सुरक्षित रखें",
+        "गीले मौसम में भारी छंटाई न करें"
+      ]
+    }
+  },
+  "Grape___healthy": {
+    "crop": "Grape",
+    "disease": "Healthy",
+    "severity": "None",
+    "symptoms": "Leaf looks normal with no visible disease signs.",
+    "immediate_action": [
+      "No treatment needed",
+      "Keep monitoring the plants regularly"
+    ],
+    "prevention": [
+      "Water at the base of the plant",
+      "Keep the field clean of weeds and fallen leaves",
+      "Use balanced fertilizer"
+    ],
+    "products": [],
+    "hi": {
+      "crop": "अंगूर",
+      "disease": "स्वस्थ",
+      "severity": "कोई नहीं",
+      "symptoms": "पत्ती सामान्य दिख रही है, बीमारी के कोई निशान नहीं हैं।",
+      "immediate_action": [
+        "किसी इलाज की ज़रूरत नहीं",
+        "पौधों की नियमित निगरानी करते रहें"
+      ],
+      "prevention": [
+        "पानी पौधे की जड़ के पास दें",
+        "खेत को खरपतवार और गिरी हुई पत्तियों से साफ़ रखें",
+        "संतुलित खाद का इस्तेमाल करें"
+      ]
+    }
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "crop": "Grape",
+    "disease": "Leaf Blight (Isariopsis Leaf Spot)",
+    "severity": "Medium",
+    "symptoms": "Irregular dark brown spots on leaves that may merge and cause leaf drop.",
+    "immediate_action": [
+      "Remove infected leaves",
+      "Spray a suitable fungicide as per label"
+    ],
+    "prevention": [
+      "Prune for airflow",
+      "Avoid overhead watering"
+    ],
+    "products": [
+      {
+        "type": "Fungicide recommended for leaf spot diseases",
+        "name": "Blitox 50 (copper oxychloride)",
+        "link": "https://www.google.com/search?q=Blitox+50+%28copper+oxychloride%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Dithane M-45 (mancozeb)",
+        "link": "https://www.google.com/search?q=Dithane+M-45+%28mancozeb%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "अंगूर",
+      "disease": "पत्ती झुलसा (इसारियोप्सिस पत्ती धब्बा)",
+      "severity": "मध्यम",
+      "symptoms": "पत्तियों पर टेढ़े-मेढ़े गहरे भूरे धब्बे जो मिल सकते हैं और पत्तियाँ गिर सकती हैं।",
+      "immediate_action": [
+        "बीमार पत्तियाँ तोड़कर हटा दें",
+        "लेबल के अनुसार उपयुक्त फफूंदनाशक दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "हवा के लिए छंटाई करें",
+        "पौधों पर ऊपर से पानी न डालें"
+      ]
+    }
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "crop": "Orange",
+    "disease": "Citrus Greening (Huanglongbing)",
+    "severity": "Very High",
+    "symptoms": "Yellow blotchy mottling of leaves, lopsided small green fruit.",
+    "immediate_action": [
+      "Contact your local agriculture department or KVK immediately",
+      "Remove severely infected trees as advised by experts"
+    ],
+    "prevention": [
+      "Control citrus psyllid insects",
+      "Use certified disease-free plants"
+    ],
+    "products": [
+      {
+        "type": "Insect control for psyllids (ask local expert)",
+        "name": "Confidor (imidacloprid)",
+        "link": "https://www.google.com/search?q=Confidor+%28imidacloprid%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "संतरा",
+      "disease": "सिट्रस ग्रीनिंग (हुआंगलॉन्गबिंग)",
+      "severity": "बहुत ज़्यादा",
+      "symptoms": "पत्तियों पर पीले चितकबरे निशान, फल छोटे, हरे और एक तरफ़ से टेढ़े।",
+      "immediate_action": [
+        "तुरंत अपने स्थानीय कृषि विभाग या कृषि विज्ञान केंद्र (KVK) से संपर्क करें",
+        "विशेषज्ञों की सलाह के अनुसार बहुत ज़्यादा बीमार पेड़ हटा दें"
+      ],
+      "prevention": [
+        "सिट्रस साइलिड कीट पर नियंत्रण रखें",
+        "प्रमाणित रोगमुक्त पौधे इस्तेमाल करें"
+      ]
+    }
+  },
+  "Peach___Bacterial_spot": {
+    "crop": "Peach",
+    "disease": "Bacterial Spot",
+    "severity": "Medium",
+    "symptoms": "Small dark angular spots on leaves, which may fall out leaving holes, and spots on fruit.",
+    "immediate_action": [
+      "Spray a copper-based product as per label",
+      "Prune and remove infected twigs"
+    ],
+    "prevention": [
+      "Plant resistant varieties",
+      "Avoid overhead watering"
+    ],
+    "products": [
+      {
+        "type": "Copper-based bactericide",
+        "name": "Blitox 50 (copper oxychloride)",
+        "link": "https://www.google.com/search?q=Blitox+50+%28copper+oxychloride%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Kocide (copper hydroxide)",
+        "link": "https://www.google.com/search?q=Kocide+%28copper+hydroxide%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "आड़ू",
+      "disease": "जीवाणु धब्बा रोग",
+      "severity": "मध्यम",
+      "symptoms": "पत्तियों पर छोटे गहरे कोणीय धब्बे जो गिरकर छेद छोड़ सकते हैं, और फल पर धब्बे।",
+      "immediate_action": [
+        "लेबल के अनुसार कॉपर वाली दवा का छिड़काव करें",
+        "बीमार टहनियों को काटकर हटा दें"
+      ],
+      "prevention": [
+        "रोग-रोधी किस्में लगाएँ",
+        "पौधों पर ऊपर से पानी न डालें"
+      ]
+    }
+  },
+  "Peach___healthy": {
+    "crop": "Peach",
+    "disease": "Healthy",
+    "severity": "None",
+    "symptoms": "Leaf looks normal with no visible disease signs.",
+    "immediate_action": [
+      "No treatment needed",
+      "Keep monitoring the plants regularly"
+    ],
+    "prevention": [
+      "Water at the base of the plant",
+      "Keep the field clean of weeds and fallen leaves",
+      "Use balanced fertilizer"
+    ],
+    "products": [],
+    "hi": {
+      "crop": "आड़ू",
+      "disease": "स्वस्थ",
+      "severity": "कोई नहीं",
+      "symptoms": "पत्ती सामान्य दिख रही है, बीमारी के कोई निशान नहीं हैं।",
+      "immediate_action": [
+        "किसी इलाज की ज़रूरत नहीं",
+        "पौधों की नियमित निगरानी करते रहें"
+      ],
+      "prevention": [
+        "पानी पौधे की जड़ के पास दें",
+        "खेत को खरपतवार और गिरी हुई पत्तियों से साफ़ रखें",
+        "संतुलित खाद का इस्तेमाल करें"
+      ]
+    }
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "crop": "Bell Pepper",
+    "disease": "Bacterial Spot",
+    "severity": "Medium",
+    "symptoms": "Small water-soaked spots on leaves that turn brown, rough spots on fruit.",
+    "immediate_action": [
+      "Remove infected plants and leaves",
+      "Spray a copper-based product as per label"
+    ],
+    "prevention": [
+      "Use disease-free seed",
+      "Rotate crops",
+      "Avoid working in wet fields"
+    ],
+    "products": [
+      {
+        "type": "Copper-based bactericide",
+        "name": "Blitox 50 (copper oxychloride)",
+        "link": "https://www.google.com/search?q=Blitox+50+%28copper+oxychloride%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Kocide (copper hydroxide)",
+        "link": "https://www.google.com/search?q=Kocide+%28copper+hydroxide%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "शिमला मिर्च",
+      "disease": "जीवाणु धब्बा रोग",
+      "severity": "मध्यम",
+      "symptoms": "पत्तियों पर छोटे पानी जैसे धब्बे जो भूरे हो जाते हैं, और फल पर खुरदरे धब्बे।",
+      "immediate_action": [
+        "बीमार पौधे और पत्तियाँ हटा दें",
+        "लेबल के अनुसार कॉपर वाली दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "रोगमुक्त बीज इस्तेमाल करें",
+        "फसल चक्र अपनाएँ (हर बार अलग फसल लगाएँ)",
+        "गीले खेत में काम करने से बचें"
+      ]
+    }
+  },
+  "Pepper,_bell___healthy": {
+    "crop": "Bell Pepper",
+    "disease": "Healthy",
+    "severity": "None",
+    "symptoms": "Leaf looks normal with no visible disease signs.",
+    "immediate_action": [
+      "No treatment needed",
+      "Keep monitoring the plants regularly"
+    ],
+    "prevention": [
+      "Water at the base of the plant",
+      "Keep the field clean of weeds and fallen leaves",
+      "Use balanced fertilizer"
+    ],
+    "products": [],
+    "hi": {
+      "crop": "शिमला मिर्च",
+      "disease": "स्वस्थ",
+      "severity": "कोई नहीं",
+      "symptoms": "पत्ती सामान्य दिख रही है, बीमारी के कोई निशान नहीं हैं।",
+      "immediate_action": [
+        "किसी इलाज की ज़रूरत नहीं",
+        "पौधों की नियमित निगरानी करते रहें"
+      ],
+      "prevention": [
+        "पानी पौधे की जड़ के पास दें",
+        "खेत को खरपतवार और गिरी हुई पत्तियों से साफ़ रखें",
+        "संतुलित खाद का इस्तेमाल करें"
+      ]
+    }
+  },
+  "Potato___Early_blight": {
+    "crop": "Potato",
+    "disease": "Early Blight",
+    "severity": "Medium",
+    "symptoms": "Dark brown spots with ring pattern (target look) on older leaves first.",
+    "immediate_action": [
+      "Remove badly infected leaves",
+      "Spray a suitable fungicide as per label"
+    ],
+    "prevention": [
+      "Rotate crops",
+      "Use certified seed",
+      "Keep plants well fertilized and watered"
+    ],
+    "products": [
+      {
+        "type": "Fungicide recommended for early blight",
+        "name": "Dithane M-45 (mancozeb)",
+        "link": "https://www.google.com/search?q=Dithane+M-45+%28mancozeb%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Kavach (chlorothalonil)",
+        "link": "https://www.google.com/search?q=Kavach+%28chlorothalonil%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "आलू",
+      "disease": "अगेती झुलसा",
+      "severity": "मध्यम",
+      "symptoms": "पहले पुरानी पत्तियों पर छल्लेदार (निशाने जैसे) गहरे भूरे धब्बे।",
+      "immediate_action": [
+        "बुरी तरह बीमार पत्तियाँ तोड़कर हटा दें",
+        "लेबल के अनुसार उपयुक्त फफूंदनाशक दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "फसल चक्र अपनाएँ (हर बार अलग फसल लगाएँ)",
+        "प्रमाणित बीज इस्तेमाल करें",
+        "पौधों को ठीक से खाद और पानी देते रहें"
+      ]
+    }
+  },
+  "Potato___healthy": {
+    "crop": "Potato",
+    "disease": "Healthy",
+    "severity": "None",
+    "symptoms": "Leaf looks normal with no visible disease signs.",
+    "immediate_action": [
+      "No treatment needed",
+      "Keep monitoring the plants regularly"
+    ],
+    "prevention": [
+      "Water at the base of the plant",
+      "Keep the field clean of weeds and fallen leaves",
+      "Use balanced fertilizer"
+    ],
+    "products": [],
+    "hi": {
+      "crop": "आलू",
+      "disease": "स्वस्थ",
+      "severity": "कोई नहीं",
+      "symptoms": "पत्ती सामान्य दिख रही है, बीमारी के कोई निशान नहीं हैं।",
+      "immediate_action": [
+        "किसी इलाज की ज़रूरत नहीं",
+        "पौधों की नियमित निगरानी करते रहें"
+      ],
+      "prevention": [
+        "पानी पौधे की जड़ के पास दें",
+        "खेत को खरपतवार और गिरी हुई पत्तियों से साफ़ रखें",
+        "संतुलित खाद का इस्तेमाल करें"
+      ]
+    }
+  },
+  "Potato___Late_blight": {
+    "crop": "Potato",
+    "disease": "Late Blight",
+    "severity": "Very High",
+    "symptoms": "Dark water-soaked patches on leaves with white fungal growth underneath, spreads very fast in cool wet weather.",
+    "immediate_action": [
+      "Act immediately: remove and destroy infected plants",
+      "Spray a recommended fungicide as per label and local advice"
+    ],
+    "prevention": [
+      "Use certified seed tubers",
+      "Avoid overhead irrigation",
+      "Monitor fields in cool humid weather"
+    ],
+    "products": [
+      {
+        "type": "Fungicide recommended for late blight",
+        "name": "Ridomil Gold (metalaxyl-M + mancozeb)",
+        "link": "https://www.google.com/search?q=Ridomil+Gold+%28metalaxyl-M+%2B+mancozeb%29+buy+online+India",
+        "dose": "200-250 g per acre (about 2 g per litre of water), as used in field trials. Always confirm on the product label.",
+        "dose_hi": "प्रति एकड़ 200-250 ग्राम (लगभग 2 ग्राम प्रति लीटर पानी), जैसा फील्ड ट्रायल में इस्तेमाल हुआ। हमेशा उत्पाद के लेबल से पुष्टि करें।"
+      },
+      {
+        "type": "",
+        "name": "Dithane M-45 (mancozeb)",
+        "link": "https://www.google.com/search?q=Dithane+M-45+%28mancozeb%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "आलू",
+      "disease": "पिछेती झुलसा",
+      "severity": "बहुत ज़्यादा",
+      "symptoms": "पत्तियों पर गहरे पानी जैसे धब्बे, नीचे सफ़ेद फफूंद; ठंडे गीले मौसम में बहुत तेज़ी से फैलता है।",
+      "immediate_action": [
+        "तुरंत कार्रवाई करें: बीमार पौधों को उखाड़कर नष्ट कर दें",
+        "लेबल और स्थानीय सलाह के अनुसार सुझाई गई फफूंदनाशक दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "प्रमाणित बीज कंद इस्तेमाल करें",
+        "ऊपर से (फव्वारे से) सिंचाई न करें",
+        "ठंडे और नमी वाले मौसम में खेत की निगरानी करें"
+      ]
+    }
+  },
+  "Raspberry___healthy": {
+    "crop": "Raspberry",
+    "disease": "Healthy",
+    "severity": "None",
+    "symptoms": "Leaf looks normal with no visible disease signs.",
+    "immediate_action": [
+      "No treatment needed",
+      "Keep monitoring the plants regularly"
+    ],
+    "prevention": [
+      "Water at the base of the plant",
+      "Keep the field clean of weeds and fallen leaves",
+      "Use balanced fertilizer"
+    ],
+    "products": [],
+    "hi": {
+      "crop": "रसभरी",
+      "disease": "स्वस्थ",
+      "severity": "कोई नहीं",
+      "symptoms": "पत्ती सामान्य दिख रही है, बीमारी के कोई निशान नहीं हैं।",
+      "immediate_action": [
+        "किसी इलाज की ज़रूरत नहीं",
+        "पौधों की नियमित निगरानी करते रहें"
+      ],
+      "prevention": [
+        "पानी पौधे की जड़ के पास दें",
+        "खेत को खरपतवार और गिरी हुई पत्तियों से साफ़ रखें",
+        "संतुलित खाद का इस्तेमाल करें"
+      ]
+    }
+  },
+  "Soybean___healthy": {
+    "crop": "Soybean",
+    "disease": "Healthy",
+    "severity": "None",
+    "symptoms": "Leaf looks normal with no visible disease signs.",
+    "immediate_action": [
+      "No treatment needed",
+      "Keep monitoring the plants regularly"
+    ],
+    "prevention": [
+      "Water at the base of the plant",
+      "Keep the field clean of weeds and fallen leaves",
+      "Use balanced fertilizer"
+    ],
+    "products": [],
+    "hi": {
+      "crop": "सोयाबीन",
+      "disease": "स्वस्थ",
+      "severity": "कोई नहीं",
+      "symptoms": "पत्ती सामान्य दिख रही है, बीमारी के कोई निशान नहीं हैं।",
+      "immediate_action": [
+        "किसी इलाज की ज़रूरत नहीं",
+        "पौधों की नियमित निगरानी करते रहें"
+      ],
+      "prevention": [
+        "पानी पौधे की जड़ के पास दें",
+        "खेत को खरपतवार और गिरी हुई पत्तियों से साफ़ रखें",
+        "संतुलित खाद का इस्तेमाल करें"
+      ]
+    }
+  },
+  "Squash___Powdery_mildew": {
+    "crop": "Squash",
+    "disease": "Powdery Mildew",
+    "severity": "Medium",
+    "symptoms": "White powdery patches on the leaf surface, leaves turn yellow and dry.",
+    "immediate_action": [
+      "Remove badly affected leaves",
+      "Spray sulphur-based or recommended fungicide as per label"
+    ],
+    "prevention": [
+      "Give plants space for airflow",
+      "Avoid overhead watering"
+    ],
+    "products": [
+      {
+        "type": "Sulphur-based fungicide",
+        "name": "Thiovit Jet (wettable sulphur)",
+        "link": "https://www.google.com/search?q=Thiovit+Jet+%28wettable+sulphur%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Score (difenoconazole)",
+        "link": "https://www.google.com/search?q=Score+%28difenoconazole%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "कद्दू वर्गीय (स्क्वैश)",
+      "disease": "चूर्णिल आसिता (पाउडरी मिल्ड्यू)",
+      "severity": "मध्यम",
+      "symptoms": "पत्ती की सतह पर सफ़ेद पाउडर जैसे धब्बे, पत्तियाँ पीली पड़कर सूख जाती हैं।",
+      "immediate_action": [
+        "बुरी तरह प्रभावित पत्तियाँ तोड़कर हटा दें",
+        "लेबल के अनुसार सल्फर वाली या सुझाई गई फफूंदनाशक दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "हवा के आने-जाने के लिए पौधों के बीच जगह रखें",
+        "पौधों पर ऊपर से पानी न डालें"
+      ]
+    }
+  },
+  "Strawberry___healthy": {
+    "crop": "Strawberry",
+    "disease": "Healthy",
+    "severity": "None",
+    "symptoms": "Leaf looks normal with no visible disease signs.",
+    "immediate_action": [
+      "No treatment needed",
+      "Keep monitoring the plants regularly"
+    ],
+    "prevention": [
+      "Water at the base of the plant",
+      "Keep the field clean of weeds and fallen leaves",
+      "Use balanced fertilizer"
+    ],
+    "products": [],
+    "hi": {
+      "crop": "स्ट्रॉबेरी",
+      "disease": "स्वस्थ",
+      "severity": "कोई नहीं",
+      "symptoms": "पत्ती सामान्य दिख रही है, बीमारी के कोई निशान नहीं हैं।",
+      "immediate_action": [
+        "किसी इलाज की ज़रूरत नहीं",
+        "पौधों की नियमित निगरानी करते रहें"
+      ],
+      "prevention": [
+        "पानी पौधे की जड़ के पास दें",
+        "खेत को खरपतवार और गिरी हुई पत्तियों से साफ़ रखें",
+        "संतुलित खाद का इस्तेमाल करें"
+      ]
+    }
+  },
+  "Strawberry___Leaf_scorch": {
+    "crop": "Strawberry",
+    "disease": "Leaf Scorch",
+    "severity": "Medium",
+    "symptoms": "Small purple spots on leaves that grow and make the leaf look scorched.",
+    "immediate_action": [
+      "Remove infected leaves",
+      "Spray a suitable fungicide as per label"
+    ],
+    "prevention": [
+      "Use healthy planting material",
+      "Avoid overcrowding and overhead watering"
+    ],
+    "products": [
+      {
+        "type": "Fungicide recommended for leaf spot diseases",
+        "name": "Dithane M-45 (mancozeb)",
+        "link": "https://www.google.com/search?q=Dithane+M-45+%28mancozeb%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Kavach (chlorothalonil)",
+        "link": "https://www.google.com/search?q=Kavach+%28chlorothalonil%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "स्ट्रॉबेरी",
+      "disease": "पत्ती झुलसन",
+      "severity": "मध्यम",
+      "symptoms": "पत्तियों पर छोटे बैंगनी धब्बे जो बढ़कर पत्ती को झुलसी हुई जैसा बना देते हैं।",
+      "immediate_action": [
+        "बीमार पत्तियाँ तोड़कर हटा दें",
+        "लेबल के अनुसार उपयुक्त फफूंदनाशक दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "स्वस्थ रोपण सामग्री इस्तेमाल करें",
+        "पौधे बहुत पास-पास न लगाएँ और ऊपर से पानी न डालें"
+      ]
+    }
+  },
+  "Tomato___Bacterial_spot": {
+    "crop": "Tomato",
+    "disease": "Bacterial Spot",
+    "severity": "Medium",
+    "symptoms": "Small dark greasy spots on leaves and fruit, leaves may yellow and drop.",
+    "immediate_action": [
+      "Remove infected leaves",
+      "Spray a copper-based product as per label"
+    ],
+    "prevention": [
+      "Use disease-free seed",
+      "Rotate crops",
+      "Avoid working in wet fields"
+    ],
+    "products": [
+      {
+        "type": "Copper-based bactericide",
+        "name": "Blitox 50 (copper oxychloride)",
+        "link": "https://www.google.com/search?q=Blitox+50+%28copper+oxychloride%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Kocide (copper hydroxide)",
+        "link": "https://www.google.com/search?q=Kocide+%28copper+hydroxide%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "टमाटर",
+      "disease": "जीवाणु धब्बा रोग",
+      "severity": "मध्यम",
+      "symptoms": "पत्तियों और फल पर छोटे गहरे चिकने धब्बे, पत्तियाँ पीली पड़कर गिर सकती हैं।",
+      "immediate_action": [
+        "बीमार पत्तियाँ तोड़कर हटा दें",
+        "लेबल के अनुसार कॉपर वाली दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "रोगमुक्त बीज इस्तेमाल करें",
+        "फसल चक्र अपनाएँ (हर बार अलग फसल लगाएँ)",
+        "गीले खेत में काम करने से बचें"
+      ]
+    }
+  },
+  "Tomato___Early_blight": {
+    "crop": "Tomato",
+    "disease": "Early Blight",
+    "severity": "Medium",
+    "symptoms": "Brown spots with concentric rings on older leaves, yellowing around spots.",
+    "immediate_action": [
+      "Remove infected lower leaves",
+      "Spray a suitable fungicide as per label"
+    ],
+    "prevention": [
+      "Rotate crops",
+      "Mulch the soil",
+      "Water at the base of the plant"
+    ],
+    "products": [
+      {
+        "type": "Fungicide recommended for early blight",
+        "name": "Dithane M-45 (mancozeb)",
+        "link": "https://www.google.com/search?q=Dithane+M-45+%28mancozeb%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Kavach (chlorothalonil)",
+        "link": "https://www.google.com/search?q=Kavach+%28chlorothalonil%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "टमाटर",
+      "disease": "अगेती झुलसा",
+      "severity": "मध्यम",
+      "symptoms": "पुरानी पत्तियों पर छल्लेदार भूरे धब्बे, धब्बों के आसपास पीलापन।",
+      "immediate_action": [
+        "नीचे की बीमार पत्तियाँ तोड़कर हटा दें",
+        "लेबल के अनुसार उपयुक्त फफूंदनाशक दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "फसल चक्र अपनाएँ (हर बार अलग फसल लगाएँ)",
+        "मिट्टी पर मल्च (पलवार) बिछाएँ",
+        "पानी पौधे की जड़ के पास दें"
+      ]
+    }
+  },
+  "Tomato___healthy": {
+    "crop": "Tomato",
+    "disease": "Healthy",
+    "severity": "None",
+    "symptoms": "Leaf looks normal with no visible disease signs.",
+    "immediate_action": [
+      "No treatment needed",
+      "Keep monitoring the plants regularly"
+    ],
+    "prevention": [
+      "Water at the base of the plant",
+      "Keep the field clean of weeds and fallen leaves",
+      "Use balanced fertilizer"
+    ],
+    "products": [],
+    "hi": {
+      "crop": "टमाटर",
+      "disease": "स्वस्थ",
+      "severity": "कोई नहीं",
+      "symptoms": "पत्ती सामान्य दिख रही है, बीमारी के कोई निशान नहीं हैं।",
+      "immediate_action": [
+        "किसी इलाज की ज़रूरत नहीं",
+        "पौधों की नियमित निगरानी करते रहें"
+      ],
+      "prevention": [
+        "पानी पौधे की जड़ के पास दें",
+        "खेत को खरपतवार और गिरी हुई पत्तियों से साफ़ रखें",
+        "संतुलित खाद का इस्तेमाल करें"
+      ]
+    }
+  },
+  "Tomato___Late_blight": {
+    "crop": "Tomato",
+    "disease": "Late Blight",
+    "severity": "Very High",
+    "symptoms": "Large dark water-soaked patches on leaves and stems, white mould under leaves in humid weather.",
+    "immediate_action": [
+      "Act immediately: remove and destroy infected plants",
+      "Spray a recommended fungicide as per label and local advice"
+    ],
+    "prevention": [
+      "Avoid overhead watering",
+      "Space plants for airflow",
+      "Monitor in cool humid weather"
+    ],
+    "products": [
+      {
+        "type": "Fungicide recommended for late blight",
+        "name": "Ridomil Gold (metalaxyl-M + mancozeb)",
+        "link": "https://www.google.com/search?q=Ridomil+Gold+%28metalaxyl-M+%2B+mancozeb%29+buy+online+India",
+        "dose": "200-250 g per acre (about 2 g per litre of water), as used in field trials. Always confirm on the product label.",
+        "dose_hi": "प्रति एकड़ 200-250 ग्राम (लगभग 2 ग्राम प्रति लीटर पानी), जैसा फील्ड ट्रायल में इस्तेमाल हुआ। हमेशा उत्पाद के लेबल से पुष्टि करें।"
+      },
+      {
+        "type": "",
+        "name": "Dithane M-45 (mancozeb)",
+        "link": "https://www.google.com/search?q=Dithane+M-45+%28mancozeb%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "टमाटर",
+      "disease": "पिछेती झुलसा",
+      "severity": "बहुत ज़्यादा",
+      "symptoms": "पत्तियों और तनों पर बड़े गहरे पानी जैसे धब्बे, नमी में पत्तियों के नीचे सफ़ेद फफूंद।",
+      "immediate_action": [
+        "तुरंत कार्रवाई करें: बीमार पौधों को उखाड़कर नष्ट कर दें",
+        "लेबल और स्थानीय सलाह के अनुसार सुझाई गई फफूंदनाशक दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "पौधों पर ऊपर से पानी न डालें",
+        "हवा के लिए पौधों के बीच दूरी रखें",
+        "ठंडे और नमी वाले मौसम में निगरानी करें"
+      ]
+    }
+  },
+  "Tomato___Leaf_Mold": {
+    "crop": "Tomato",
+    "disease": "Leaf Mold",
+    "severity": "Medium",
+    "symptoms": "Pale yellow spots on upper leaf surface, olive-green mould underneath.",
+    "immediate_action": [
+      "Remove infected leaves",
+      "Improve ventilation",
+      "Spray a suitable fungicide as per label"
+    ],
+    "prevention": [
+      "Reduce humidity",
+      "Avoid wetting the leaves"
+    ],
+    "products": [
+      {
+        "type": "Fungicide recommended for leaf mold",
+        "name": "Kavach (chlorothalonil)",
+        "link": "https://www.google.com/search?q=Kavach+%28chlorothalonil%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Dithane M-45 (mancozeb)",
+        "link": "https://www.google.com/search?q=Dithane+M-45+%28mancozeb%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "टमाटर",
+      "disease": "पत्ती फफूंद (लीफ मोल्ड)",
+      "severity": "मध्यम",
+      "symptoms": "पत्ती की ऊपरी सतह पर हल्के पीले धब्बे और नीचे जैतूनी-हरी फफूंद।",
+      "immediate_action": [
+        "बीमार पत्तियाँ तोड़कर हटा दें",
+        "हवा का आना-जाना (वेंटिलेशन) बेहतर करें",
+        "लेबल के अनुसार उपयुक्त फफूंदनाशक दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "नमी कम करें",
+        "पत्तियों को गीला होने से बचाएँ"
+      ]
+    }
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "crop": "Tomato",
+    "disease": "Septoria Leaf Spot",
+    "severity": "Medium",
+    "symptoms": "Many small round spots with gray centres and dark edges on lower leaves.",
+    "immediate_action": [
+      "Remove infected leaves",
+      "Spray a suitable fungicide as per label"
+    ],
+    "prevention": [
+      "Rotate crops",
+      "Mulch the soil",
+      "Avoid overhead watering"
+    ],
+    "products": [
+      {
+        "type": "Fungicide recommended for leaf spot diseases",
+        "name": "Kavach (chlorothalonil)",
+        "link": "https://www.google.com/search?q=Kavach+%28chlorothalonil%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Dithane M-45 (mancozeb)",
+        "link": "https://www.google.com/search?q=Dithane+M-45+%28mancozeb%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "टमाटर",
+      "disease": "सेप्टोरिया पत्ती धब्बा",
+      "severity": "मध्यम",
+      "symptoms": "नीचे की पत्तियों पर कई छोटे गोल धब्बे, बीच में धूसर और किनारे गहरे।",
+      "immediate_action": [
+        "बीमार पत्तियाँ तोड़कर हटा दें",
+        "लेबल के अनुसार उपयुक्त फफूंदनाशक दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "फसल चक्र अपनाएँ (हर बार अलग फसल लगाएँ)",
+        "मिट्टी पर मल्च (पलवार) बिछाएँ",
+        "पौधों पर ऊपर से पानी न डालें"
+      ]
+    }
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "crop": "Tomato",
+    "disease": "Spider Mites",
+    "severity": "Medium",
+    "symptoms": "Tiny yellow speckles on leaves, fine webbing, leaves turn dry and bronze.",
+    "immediate_action": [
+      "Spray water on the underside of leaves to knock mites off",
+      "Use a suitable miticide as per label if heavy"
+    ],
+    "prevention": [
+      "Avoid dusty, dry conditions",
+      "Keep plants well watered"
+    ],
+    "products": [
+      {
+        "type": "Miticide (ask local agri shop for approved options)",
+        "name": "Oberon (spiromesifen)",
+        "link": "https://www.google.com/search?q=Oberon+%28spiromesifen%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Vertimec (abamectin)",
+        "link": "https://www.google.com/search?q=Vertimec+%28abamectin%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "टमाटर",
+      "disease": "मकड़ी माइट (लाल मकड़ी)",
+      "severity": "मध्यम",
+      "symptoms": "पत्तियों पर बारीक पीले दाग़, महीन जाला, पत्तियाँ सूखकर काँसे जैसी हो जाती हैं।",
+      "immediate_action": [
+        "पत्तियों के नीचे की तरफ़ पानी की धार मारकर माइट्स झाड़ दें",
+        "प्रकोप ज़्यादा हो तो लेबल के अनुसार उपयुक्त माइटनाशक इस्तेमाल करें"
+      ],
+      "prevention": [
+        "धूल भरी और बहुत सूखी स्थिति से बचें",
+        "पौधों को ठीक से पानी देते रहें"
+      ]
+    }
+  },
+  "Tomato___Target_Spot": {
+    "crop": "Tomato",
+    "disease": "Target Spot",
+    "severity": "Medium",
+    "symptoms": "Brown spots with rings on leaves, stems and fruit.",
+    "immediate_action": [
+      "Remove infected leaves",
+      "Spray a suitable fungicide as per label"
+    ],
+    "prevention": [
+      "Rotate crops",
+      "Improve airflow between plants"
+    ],
+    "products": [
+      {
+        "type": "Fungicide recommended for leaf spot diseases",
+        "name": "Kavach (chlorothalonil)",
+        "link": "https://www.google.com/search?q=Kavach+%28chlorothalonil%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Score (difenoconazole)",
+        "link": "https://www.google.com/search?q=Score+%28difenoconazole%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "टमाटर",
+      "disease": "टारगेट स्पॉट (गोल छल्लेदार धब्बा)",
+      "severity": "मध्यम",
+      "symptoms": "पत्तियों, तनों और फल पर छल्लेदार भूरे धब्बे।",
+      "immediate_action": [
+        "बीमार पत्तियाँ तोड़कर हटा दें",
+        "लेबल के अनुसार उपयुक्त फफूंदनाशक दवा का छिड़काव करें"
+      ],
+      "prevention": [
+        "फसल चक्र अपनाएँ (हर बार अलग फसल लगाएँ)",
+        "पौधों के बीच हवा का आना-जाना बेहतर करें"
+      ]
+    }
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "crop": "Tomato",
+    "disease": "Tomato Mosaic Virus",
+    "severity": "High",
+    "symptoms": "Mottled light and dark green leaves, leaves may be curled or distorted.",
+    "immediate_action": [
+      "Remove and destroy infected plants (no cure for virus)",
+      "Wash hands and tools after touching infected plants"
+    ],
+    "prevention": [
+      "Use virus-free seed",
+      "Disinfect tools",
+      "Control weeds"
+    ],
+    "products": [],
+    "hi": {
+      "crop": "टमाटर",
+      "disease": "टमाटर मोज़ेक वायरस",
+      "severity": "ज़्यादा",
+      "symptoms": "पत्तियों पर हल्के और गहरे हरे चितकबरे निशान, पत्तियाँ मुड़ी या बिगड़ी हुई हो सकती हैं।",
+      "immediate_action": [
+        "बीमार पौधों को उखाड़कर नष्ट करें (वायरस का कोई इलाज नहीं है)",
+        "बीमार पौधे छूने के बाद हाथ और औज़ार धो लें"
+      ],
+      "prevention": [
+        "वायरस-मुक्त बीज इस्तेमाल करें",
+        "औज़ारों को कीटाणुरहित करें",
+        "खरपतवार नियंत्रित रखें"
+      ]
+    }
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "crop": "Tomato",
+    "disease": "Tomato Yellow Leaf Curl Virus",
+    "severity": "High",
+    "symptoms": "Leaves curl upward and turn yellow, plants are stunted.",
+    "immediate_action": [
+      "Remove infected plants (no cure for virus)",
+      "Control whiteflies as per local advice"
+    ],
+    "prevention": [
+      "Use resistant varieties",
+      "Use insect nets in nurseries",
+      "Control weeds"
+    ],
+    "products": [
+      {
+        "type": "Whitefly control (ask local expert)",
+        "name": "Confidor (imidacloprid)",
+        "link": "https://www.google.com/search?q=Confidor+%28imidacloprid%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      },
+      {
+        "type": "",
+        "name": "Ulala (flonicamid)",
+        "link": "https://www.google.com/search?q=Ulala+%28flonicamid%29+buy+online+India",
+        "dose": "Dose per acre: see the product label / pack (varies by crop and formulation).",
+        "dose_hi": "प्रति एकड़ मात्रा: उत्पाद के लेबल / पैक पर देखें (फसल और फॉर्मुलेशन के अनुसार बदलती है)।"
+      }
+    ],
+    "hi": {
+      "crop": "टमाटर",
+      "disease": "टमाटर पीला पत्ती मरोड़ वायरस",
+      "severity": "ज़्यादा",
+      "symptoms": "पत्तियाँ ऊपर की ओर मुड़कर पीली हो जाती हैं, पौधे बौने रह जाते हैं।",
+      "immediate_action": [
+        "बीमार पौधों को उखाड़कर हटा दें (वायरस का कोई इलाज नहीं है)",
+        "स्थानीय सलाह के अनुसार सफ़ेद मक्खी पर नियंत्रण करें"
+      ],
+      "prevention": [
+        "रोग-रोधी किस्में इस्तेमाल करें",
+        "नर्सरी में कीट-रोधी जाली लगाएँ",
+        "खरपतवार नियंत्रित रखें"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Yahan agrivision.tflite aur class_names.json daalo (model folder ke andar).
