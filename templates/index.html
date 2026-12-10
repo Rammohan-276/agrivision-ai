@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgriVision AI</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", "Nirmala UI", Arial, sans-serif; background: #f2f7f3; color: #1d2b22; }
+  header { background: #0f3d26; color: #fff; padding: 18px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  header h1 { margin: 0; font-size: 24px; }
+  header p { margin: 4px 0 0; color: #b9dcc6; font-size: 14px; }
+  .lang { display: flex; gap: 6px; }
+  .lang button { background: transparent; color: #fff; border: 1px solid #b9dcc6; padding: 8px 14px; border-radius: 20px; font-size: 14px; cursor: pointer; }
+  .lang button.active { background: #1f8f4e; border-color: #1f8f4e; font-weight: bold; }
+  main { max-width: 760px; margin: 24px auto; padding: 0 16px; }
+  .card { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 18px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  .step { color: #1f8f4e; font-weight: bold; font-size: 13px; letter-spacing: 1px; }
+  input[type=file] { margin: 12px 0; }
+  button.main { background: #1f8f4e; color: #fff; border: 0; padding: 12px 22px; border-radius: 8px; font-size: 16px; cursor: pointer; }
+  button.main:disabled { background: #9bbfa9; cursor: not-allowed; }
+  #preview { max-width: 100%; max-height: 300px; border-radius: 8px; margin-top: 10px; display: none; }
+  .badge { display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: 13px; font-weight: bold; color: #fff; }
+  .sev-None { background: #1f8f4e; } .sev-Medium { background: #e0a400; }
+  .sev-High { background: #e06a00; } .sev-Very { background: #c62828; }
+  ul { padding-left: 20px; } h3 { margin-bottom: 6px; }
+  .warn { background: #fff4d6; border-left: 4px solid #e0a400; padding: 10px 14px; border-radius: 6px; margin-bottom: 12px; }
+  .small { color: #5b6b61; font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>AgriVision AI</h1>
+    <p id="t_sub"></p>
+  </div>
+  <div class="lang">
+    <button id="btn_en" onclick="setLang('en')">English</button>
+    <button id="btn_hi" onclick="setLang('hi')">हिन्दी</button>
+  </div>
+</header>
+<main>
+  <div class="card">
+    <div class="step" id="t_step1"></div>
+    <input type="file" id="fileInput" accept="image/*">
+    <br>
+    <img id="preview" alt="Leaf preview">
+    <br><br>
+    <button class="main" id="btn" disabled></button>
+    <span id="status" class="small"></span>
+  </div>
+
+  <div class="card" id="result" style="display:none"></div>
+  <p class="small" id="t_disclaimer"></p>
+</main>
+
+<script>
+const UI = {
+  en: {
+    sub: "Upload a leaf photo to get a diagnosis and advice",
+    step1: "STEP 1 · UPLOAD", analyse: "Analyse leaf", analysing: " Analysing...",
+    error: " Error: ", result: "RESULT", lowconf: "The model is not very sure about this photo. Try a clearer, closer photo of a single leaf in good light.",
+    severity: "Severity: ", confidence: "Confidence: ", nowTitle: "What to do now", preventTitle: "How to prevent it",
+    productsTitle: "Suggested treatment products", other: "Other possibilities: ",
+    disclaimer: "This is an AI prediction and may be wrong. For serious cases, confirm with a local agriculture expert (KVK / agriculture officer). Product suggestions are examples only; always follow the product label."
+  },
+  hi: {
+    sub: "पत्ती की फ़ोटो डालें और बीमारी व सलाह पाएँ",
+    step1: "चरण 1 · फ़ोटो डालें", analyse: "पत्ती की जाँच करें", analysing: " जाँच हो रही है...",
+    error: " त्रुटि: ", result: "नतीजा", lowconf: "मॉडल को इस फ़ोटो पर पूरा भरोसा नहीं है। रोशनी में, पास से, सिर्फ़ एक पत्ती की साफ़ फ़ोटो लेकर दोबारा कोशिश करें।",
+    severity: "गंभीरता: ", confidence: "भरोसा: ", nowTitle: "अभी क्या करें", preventTitle: "बचाव कैसे करें",
+    productsTitle: "सुझाई गई इलाज की दवाएँ", other: "दूसरी संभावनाएँ: ",
+    disclaimer: "यह AI का अनुमान है और गलत भी हो सकता है। गंभीर मामलों में अपने स्थानीय कृषि विशेषज्ञ (KVK / कृषि अधिकारी) से पुष्टि करें। दवाओं के सुझाव सिर्फ़ उदाहरण हैं; हमेशा दवा के लेबल के अनुसार ही इस्तेमाल करें।"
+  }
+};
+
+let lang = "en";
+let lastResult = null;
+
+const fileInput = document.getElementById("fileInput");
+const preview = document.getElementById("preview");
+const btn = document.getElementById("btn");
+const statusEl = document.getElementById("status");
+const resultEl = document.getElementById("result");
+
+function applyStaticText() {
+  const t = UI[lang];
+  document.documentElement.lang = lang;
+  document.getElementById("t_sub").textContent = t.sub;
+  document.getElementById("t_step1").textContent = t.step1;
+  document.getElementById("t_disclaimer").textContent = t.disclaimer;
+  btn.textContent = t.analyse;
+  document.getElementById("btn_en").classList.toggle("active", lang === "en");
+  document.getElementById("btn_hi").classList.toggle("active", lang === "hi");
+}
+
+function setLang(l) {
+  lang = l;
+  applyStaticText();
+  if (lastResult) showResult(lastResult);
+}
+
+fileInput.addEventListener("change", () => {
+  const f = fileInput.files[0];
+  if (!f) return;
+  preview.src = URL.createObjectURL(f);
+  preview.style.display = "block";
+  btn.disabled = false;
+  resultEl.style.display = "none";
+  lastResult = null;
+});
+
+function addList(parent, title, items) {
+  if (!items || !items.length) return;
+  const h = document.createElement("h3"); h.textContent = title; parent.appendChild(h);
+  const ul = document.createElement("ul");
+  items.forEach(t => { const li = document.createElement("li"); li.textContent = t; ul.appendChild(li); });
+  parent.appendChild(ul);
+}
+
+btn.addEventListener("click", async () => {
+  const f = fileInput.files[0];
+  if (!f) return;
+  btn.disabled = true;
+  statusEl.textContent = UI[lang].analysing;
+  const fd = new FormData();
+  fd.append("image", f);
+  try {
+    const res = await fetch("/predict", { method: "POST", body: fd });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || "Something went wrong");
+    lastResult = data;
+    showResult(data);
+    statusEl.textContent = "";
+  } catch (e) {
+    statusEl.textContent = UI[lang].error + e.message;
+  }
+  btn.disabled = false;
+});
+
+function showResult(d) {
+  const t = UI[lang];
+  const info = d.info || {};
+  const L = (lang === "hi" && info.hi) ? info.hi : info;   // Hindi block if available
+  resultEl.innerHTML = "";
+  resultEl.style.display = "block";
+
+  const step = document.createElement("div");
+  step.className = "step"; step.textContent = t.result; resultEl.appendChild(step);
+
+  if (d.low_confidence) {
+    const w = document.createElement("div");
+    w.className = "warn"; w.textContent = t.lowconf;
+    resultEl.appendChild(w);
+  }
+
+  const h = document.createElement("h2");
+  h.textContent = (L.crop || "") + " - " + (L.disease || d.class_name);
+  resultEl.appendChild(h);
+
+  const sevEn = info.severity || "Unknown";
+  const b = document.createElement("span");
+  b.className = "badge sev-" + sevEn.split(" ")[0];
+  b.textContent = t.severity + (L.severity || sevEn);
+  resultEl.appendChild(b);
+
+  const conf = document.createElement("p");
+  conf.className = "small"; conf.textContent = t.confidence + d.confidence + "%";
+  resultEl.appendChild(conf);
+
+  if (L.symptoms) { const p = document.createElement("p"); p.textContent = L.symptoms; resultEl.appendChild(p); }
+  addList(resultEl, t.nowTitle, L.immediate_action);
+  addList(resultEl, t.preventTitle, L.prevention);
+
+  if (info.products && info.products.length) {
+    const h3 = document.createElement("h3"); h3.textContent = t.productsTitle; resultEl.appendChild(h3);
+    const ul = document.createElement("ul");
+    info.products.forEach(p => {
+      const li = document.createElement("li");
+      if (p.link) { const a = document.createElement("a"); a.href = p.link; a.target = "_blank"; a.textContent = p.name || p.type; li.appendChild(a); }
+      else li.textContent = p.name || p.type;
+      const dose = (lang === "hi" && p.dose_hi) ? p.dose_hi : p.dose;
+      if (dose) { const sm = document.createElement("div"); sm.className = "small"; sm.textContent = dose; li.appendChild(sm); }
+      ul.appendChild(li);
+    });
+    resultEl.appendChild(ul);
+  }
+
+  const t3 = document.createElement("p");
+  t3.className = "small";
+  t3.textContent = t.other + d.top3.slice(1).map(x => (lang === "hi" ? (x.label_hi || x.class) : (x.label || x.class)) + " (" + x.confidence + "%)").join(", ");
+  resultEl.appendChild(t3);
+}
+
+applyStaticText();
+</script>
+</body>
+</html>
